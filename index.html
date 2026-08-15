@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дім Світла</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<div class="max-w-7xl flex justify-center mx-auto font-mono ">
+
+    <header class="basis-full bg-gray-600 text-white">
+        <nav class="flex justify-around">
+            <a class="font-bold text-4xl hover:text-emerald-200 duration-300 p-4 underline decoration-amber-300" href="">Дім Світла</a>
+            <div class="flex ">
+                <ul class="flex flex-wrap content-center gap-4 py-5 px-5">
+                    <!--Выпадающее меню для каталога меню-->
+                    <div class="relative inline-block group">
+                        <!-- Кнопка "Каталог товару" -->
+                        <button class=" text-white hover:text-emerald-200 rounded-md duration-300">Каталог товару</button>
+                    
+                        <!-- Выпадающий список -->
+                        <div class="font-mono font-semibold text-center absolute left-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10">
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Внутрішнє освітлення</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Вуличне освітлення</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">LED освітлення</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Розумне освітлення</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Лампочки</a>
+                            <a href="#" class="block px-4 py-2 text-red-600 hover:bg-gray-100">% Промоційні товари %</a>
+                        </div>
+                    </div>
+
+                    <li title="Інформація про доставку"><a class=" hover:text-amber-100 duration-300" href="">Доставка</a></li>
+                    <li title="Інформація про оплату"><a class=" hover:text-amber-100 duration-300" href="">Оплата</a></li>
+                    <li title="Інформація про гарантії"><a class=" hover:text-amber-100 duration-300" href="">Гарантія</a></li>
+                    <li title="Інформація про контакти"><a class=" hover:text-amber-100 duration-300" href="">Наші контакти</a></li>
+                </ul>
+            </div>
+            <!-- Кнопка "Замовити"-->
+            <div class="grid content-center text-black">
+                <button title="Перейти до оформлення замовлення" type="button" class=" font-mono font-semibold text-xl tracking-wide py-2 px-6 rounded-xl bg-emerald-300 hover:bg-emerald-400 duration-300">Замовити</button>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+</div>
+    
+</body>
+</html>
