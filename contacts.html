@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наші контакти</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet">
+    <link href="./fontawesome/css/all.css" rel="stylesheet">
+</head>
+<body>
+    <div class="max-w-7xl grid mx-auto font-mono bg-gray-600 text-white">
+        <!--Головне меню-->
+        <header class="grid w-full mb-3 bg-gray-700 text-shadow-md md:text-shadow-md">
+            <nav class="flex justify-around py-2">
+                <a class="font-bold text-4xl hover:text-emerald-200 duration-300 p-4 underline decoration-amber-300" href="index.html">
+                   <i class="fa-regular fa-lightbulb fa-fw" style="color: rgb(255, 255, 255);"></i>Будинок Світла</a>
+                <div class="flex ">
+                    <ul class="flex flex-wrap content-center gap-4 py-5 px-5">
+                        <li>
+                            <!--Випадаюче меню для каталогу меню-->
+                            <div class="relative inline-block group">
+                                <!-- Кнопка "Каталог товару" -->
+                                <button class=" text-white hover:text-emerald-200 rounded-md duration-300">Каталог товару</button>
+                                <!-- Випадаючий список-->
+                                <div class="font-mono font-semibold text-center absolute left-0 mt-2 w-48 bg-white border border-gray-200 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-20">
+                                    <a href="index.html#product_1" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Внутрішнє освітлення</a>
+                                    <a href="index.html#product_2" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Вуличне освітлення</a>
+                                    <a href="index.html#product_3" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">LED освітлення</a>
+                                    <a href="index.html#product_4" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Розумне освітлення</a>
+                                    <a href="index.html#product_5" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Лампочки</a>
+                                    <a href="index.html#product_6" class="block px-4 py-2 text-red-600 hover:bg-gray-100">% Промоційні товари %</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li title="Інформація про доставку"><a class=" hover:text-amber-100 duration-300" href="delivery.html">Доставка</a></li>
+                        <li title="Інформація про оплату"><a class=" hover:text-amber-100 duration-300" href="payment.html">Оплата</a></li>
+                        <li title="Інформація про гарантії"><a class=" hover:text-amber-100 duration-300" href="guarantee.html">Гарантія</a></li>
+                        <li title="Інформація про контакти"><a class=" hover:text-amber-100 duration-300" href="contacts.html">Наші контакти</a></li>
+                    </ul>
+                </div>
+                <!-- Кнопка "Замовити"-->
+                <div class="grid content-center text-black">
+                    <button title="Перейти до оформлення замовлення" type="button" class=" font-mono font-semibold text-xl tracking-wide py-2 px-6 rounded-xl bg-emerald-300 hover:bg-emerald-400 duration-300">
+                        <i class="fa-solid fa-cart-shopping fa-bounce pr-2 fa-fw" style="color: rgb(0, 0, 0);"></i>Замовити</button>
+                </div>
+            </nav>
+        </header>
+        <!--Контейнер з основною інформацією-->
+        <section class="text-[18px] px-10 tracking-tight text-base font-semibold md:text-[18px] text-wrap md:text-wrap text-shadow-lg md:text-shadow-lg pb-6 md:pb-6">
+            <img class="w-full md:w-full mr-6 mb-6 rounded-lg shadow-xl/30" src="./gallery/store_1.png" alt="Наш магазин">
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-x-[10vw] px-18 md:px-18">
+                <!--Перша колонка "Наші контакти"-->
+                <div>
+                    <h1 class="text-3xl text-start md:text-start my-4"><i class="fa-solid fa-address-card fa-fw" style="color: rgb(110, 231, 183);"></i> Наші контакти</h1>
+                    <ul>
+                        <li><i class="fa-solid fa-map-location-dot fa-fw" style="color: rgb(255, 255, 255);"></i> Адреса: вул. Центральна, 25, Київ, Україна</li>
+                        <li><i class="fa-solid fa-phone fa-fw" style="color: rgb(255, 255, 255);"></i> Телефон: +380 67 123 45 67</li>
+                        <li><i class="fa-solid fa-envelope fa-fw" style="color: rgb(255, 255, 255);"></i> Email: info@budynok-svitla.ua</li>
+                        <li><i class="fa-solid fa-globe fa-fw" style="color: rgb(255, 255, 255);"></i> Сайт: budynok-svitla.ua</li>
+                        <li><i class="fa-brands fa-square-instagram fa-fw" style="color: rgb(255, 255, 255);"></i> Instagram: @budynok_svitla.ua</li>
+                    </ul>
+                </div>
+                <!--Друга колонка "Графік роботи"-->
+                <div>
+                    <h1 class="text-3xl text-start md:text-start my-4"><i class="fa-solid fa-calendar-week fa-fw" style="color: rgb(110, 231, 183);"></i> Графік роботи:</h1>
+                    <ul class="list-disc md:list-disc list-inside md:list-inside">
+                        <li><u>Понеділок–п’ятниця:</u> 08:00–20:00</li>
+                        <li><u>Субота-неділя:</u> 8:00–18:00</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+</html>
